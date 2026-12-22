@@ -1,57 +1,60 @@
-📊 Sales Analysis Dashboard
 
-An interactive Power BI dashboard to monitor sales performance, analyze business trends, and support data-driven decision-making.
+# 📊 Sales Analysis Dashboard
 
-🎯 Project Overview
+> An interactive Power BI dashboard to analyze sales performance, track business KPIs, and generate actionable insights.
 
-This project focuses on analyzing sales data to understand business performance across products, categories, customers, and regions.
+## 🎯 Project Overview
 
-The dashboard provides a centralized view of key performance indicators (KPIs), monthly trends, and revenue insights.
+This project focuses on analyzing business sales data to understand performance across products, categories, customers, and regions.
 
-🛠️ Tools & Technologies
+The dashboard provides a centralized view of key metrics, monthly trends, and revenue insights to support data-driven decision-making.
 
-* Power BI – Interactive dashboard development
-* DAX – Measures and KPI calculations
-* Power Query – Data cleaning and transformation
-* Data Visualization – Business performance reporting
+## 🛠️ Tools & Technologies
 
-📌 Key Performance Indicators
+- **Power BI** – Interactive dashboard development
+- **Power Query** – Data cleaning and transformation
+- **DAX** – KPI calculations and YoY analysis
+- **Data Visualization** – Business reporting and insights
 
-Metric	Value
-💰 Total Sales	$1.24M
-📦 Total Orders	8,943
-👥 Total Customers	5,678
-📈 Total Profit	$248K
+## 📌 Key Performance Indicators (KPIs)
 
-📊 Dashboard Features
+| Metric | Value | YoY Growth |
+|:---|---:|---:|
+| 💰 Total Sales | $1.24M | +12.5% |
+| 📦 Total Orders | 8,943 | +10.2% |
+| 👥 Total Customers | 5,678 | +8.9% |
+| 📈 Total Profit | $248K | +15.3% |
 
-* Sales Overview: Track overall sales, orders, customers, and profit.
-* Monthly Trends: Analyze January–December sales performance.
-* Category Analysis: Compare Electronics, Furniture, and Clothing.
-* Product Performance: Identify top-selling products.
-* Regional Analysis: Compare sales across North, South, East, and West.
-* YoY Comparison: Evaluate year-over-year business growth.
+## 📊 Dashboard Features
 
-🔍 Key Insights
+- **Sales Overview:** Monitor overall business performance.
+- **Monthly Sales Trends:** Analyze sales patterns from January to December.
+- **Category Analysis:** Compare revenue across product categories.
+- **Product Analysis:** Identify top-performing products.
+- **Regional Analysis:** Evaluate sales across four regions.
+- **YoY Comparison:** Track year-over-year business growth.
 
-* Sales Growth: Total sales reached $1.24M, with 12.5% YoY growth.
-* Top Product: Laptop generated $320K in revenue.
-* Category Leader: Electronics contributed 40% of category revenue.
-* Regional Performance: North recorded $250K in sales.
+## 🔍 Key Insights
 
-⚠️ Data Quality Observation
+- **Top Product:** Laptop generated $320K in sales.
+- **Leading Category:** Electronics contributed 40% of revenue.
+- **Regional Performance:** North recorded $250K in sales.
+- **Sales Growth:** Overall sales increased by 12.5% compared to the previous year.
 
-Identified a mismatch between the written regional sales insight and the chart values.
+## ⚠️ Data Quality Observation
 
-* North region sales: $250K
-* Total regional sales: $850K
-* Actual contribution: 29.4%
-* Recommended improvement: Use dynamic DAX measures instead of static insight text.
+Identified a discrepancy between the written regional insight and the dashboard visualization.
 
-💡 Project Outcome
+- North region sales: $250K
+- Total regional sales: $850K
+- Actual revenue contribution: 29.4%
 
-Developed an interactive sales dashboard that transforms business data into meaningful visual insights, helping management monitor performance and identify opportunities for improvement.
+**Recommendation:** Use dynamic DAX measures to ensure consistency between dashboard visuals and written insights.
 
-⸻
+## 💡 Project Outcome
 
-Project Category: Data Analytics | Business Intelligence
+Developed an interactive Power BI dashboard to transform raw sales data into meaningful business insights and support better decision-making.
+
+---
+
+*Project Category: Data Analytics | Business Intelligence*
