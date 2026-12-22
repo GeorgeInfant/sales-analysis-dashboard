@@ -1,43 +1,57 @@
-# sales-analysis-dashboard
+📊 Sales Analysis Dashboard
 
-Project Overview
+An interactive Power BI dashboard to monitor sales performance, analyze business trends, and support data-driven decision-making.
 
-An interactive Power BI dashboard designed to analyze sales performance, track business KPIs, and identify trends across products, categories, and regions.
+🎯 Project Overview
 
-Objectives
+This project focuses on analyzing sales data to understand business performance across products, categories, customers, and regions.
 
-* Monitor overall sales, orders, customers, and profit.
-* Analyze monthly sales trends and YoY growth.
-* Identify top-performing products and categories.
-* Compare sales performance across regions.
-* Generate actionable business insights.
+The dashboard provides a centralized view of key performance indicators (KPIs), monthly trends, and revenue insights.
 
-Key Metrics
+🛠️ Tools & Technologies
 
-* Total Sales: $1.24M
-* Total Orders: 8,943
-* Total Customers: 5,678
-* Total Profit: $248K
+* Power BI – Interactive dashboard development
+* DAX – Measures and KPI calculations
+* Power Query – Data cleaning and transformation
+* Data Visualization – Business performance reporting
 
-Dashboard Features
+📌 Key Performance Indicators
 
-* KPI cards with YoY growth.
-* Monthly sales trend analysis.
-* Product and category performance.
-* Regional sales comparison.
-* Executive insights and recommendations.
+Metric	Value
+💰 Total Sales	$1.24M
+📦 Total Orders	8,943
+👥 Total Customers	5,678
+📈 Total Profit	$248K
 
-Tools & Technologies
+📊 Dashboard Features
 
-* Power BI
-* DAX
-* Data Visualization
-* Data Analysis
+* Sales Overview: Track overall sales, orders, customers, and profit.
+* Monthly Trends: Analyze January–December sales performance.
+* Category Analysis: Compare Electronics, Furniture, and Clothing.
+* Product Performance: Identify top-selling products.
+* Regional Analysis: Compare sales across North, South, East, and West.
+* YoY Comparison: Evaluate year-over-year business growth.
 
-Key Data Quality Observation
+🔍 Key Insights
 
-Identified a mismatch between the written regional sales insight and the chart values. Recommended dynamic DAX-based insights to improve reporting accuracy.
+* Sales Growth: Total sales reached $1.24M, with 12.5% YoY growth.
+* Top Product: Laptop generated $320K in revenue.
+* Category Leader: Electronics contributed 40% of category revenue.
+* Regional Performance: North recorded $250K in sales.
 
-Project Outcome
+⚠️ Data Quality Observation
 
-Developed an interactive dashboard to transform sales data into meaningful business insights and support data-driven decision-making.
+Identified a mismatch between the written regional sales insight and the chart values.
+
+* North region sales: $250K
+* Total regional sales: $850K
+* Actual contribution: 29.4%
+* Recommended improvement: Use dynamic DAX measures instead of static insight text.
+
+💡 Project Outcome
+
+Developed an interactive sales dashboard that transforms business data into meaningful visual insights, helping management monitor performance and identify opportunities for improvement.
+
+⸻
+
+Project Category: Data Analytics | Business Intelligence
